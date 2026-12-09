@@ -1,4 +1,4 @@
-# ominous-groundcover
+# Predicting Authorship
 AI/ML Final Project
 
 Files:
