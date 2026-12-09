@@ -1,2 +1,11 @@
 # ominous-groundcover
-AI/ML final
+AI/ML Final Project
+
+Files:
+Kfold_decision_tree.ipynb
+  Jupiter Notebook analysing the given CSV file.
+Poe_NotPoe_40words.csv
+  Word frequency data for several texts by author.
+
+This notebook uses a decision tree to predict whether or not Edgar Allen Poe wrote a certain text
+based on the frequency of 40 selected words. 
